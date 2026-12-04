@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Furniture</title>
+    <!-- linking stylesheet -->
+     <link rel="stylesheet" href="./style.css">
+    <!-- favicon -->
+     <link rel="icon" type="image/png" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN0vuR-0LYrPlHmHK0kfTTlQzzunHdiGS2X4NoksdCEg&s=10">
+    <!-- fontawesome cdn link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lavishly+Yours&family=Montez&family=Pacifico&family=Schoolbell&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- navbar -->
+     <nav class="navbar">
+        <a class="brand" href="">
+        <i class="fa-solid fa-couch"></i>           
+        <h3 class="brandName">MyFurniture</h3>
+        </a>
+
+        <!-- checkbox -->
+         <input type="checkbox" id="check">
+         <label class="icons" for="check">
+            <!-- menu -->
+             <i id="menuIcon" class="fa-solid fa-bars"></i>
+             <!-- closing -->
+              <i id="cancelIcon" class="fa-solid fa-x"></i>
+         </label>
+        <!-- navlinks -->
+         <ul class="navLinks">
+            <li class="links"><a class="link" href="#home">HOME</a></li>
+            <li class="links"><a class="link" href="#product">PRODUCTS</a></li>
+            <li class="links"><a class="link" href="#banner">ABOUT</a></li>
+            <li class="links"><a class="link" href="#contact">CONTACT</a></li>
+         </ul>
+     </nav>
+
+    <!-- hero section -->
+     <section id="home" class="hero">
+        <!-- text content -->
+         <div class="heroText">
+            <h1 class="heroTitle">MODERN FURNITURE FOR YOUR HOME</h1>
+            <p class="heroPara">DISCOVER STYLISH AND COMFORTABLE FURNITURE FOR YOUR LIVING ROOM, BEDROOM AND OFFICE</p>
+            <button class="heroButton">Shop Now</button>
+         </div>
+        <!-- image content -->
+         <div class="heroImage">
+            <img class="furnitureImage" src="./images/hero.png" alt="no image">
+         </div>
+     </section>
+
+    <!-- product section -->
+    <section id="product" class="products">
+      <!-- heading -->
+       <h1 class="productHead">Our Products</h1>
+      
+      <!-- product container -->
+       <div class="productContainer">
+         <!-- card1 -->
+          <div class="card">
+            <!-- image -->
+             <img class="cardImage" src="./images/sofa.png" alt="No Image">
+            <!-- product name -->
+             <h3 class="productName">SOFA</h3>
+             <p class="price">$750</p>
+             <button class="productButton">Buy Now</button>
+            <!-- product prize -->
+            <!-- button -->
+          </div>
+         <!-- card2 -->
+         <!-- card1 -->
+          <div class="card">
+            <!-- image -->
+             <img class="cardImage" src="./images/chair.png" alt="No Image">
+            <!-- product name -->
+             <h3 class="productName">CHAIR</h3>
+             <p class="price">$270</p>
+             <button class="productButton">Buy Now</button>
+            <!-- product prize -->
+            <!-- button -->
+          </div>
+         <!-- card3 -->
+         <!-- card1 -->
+          <div class="card">
+            <!-- image -->
+             <img class="cardImage" src="./images/bed.png" alt="No Image">
+            <!-- product name -->
+             <h3 class="productName">BED</h3>
+             <p class="price">$950</p>
+             <button class="productButton">Buy Now</button>
+            <!-- product prize -->
+            <!-- button -->
+          </div>
+       </div>
+    </section>
+
+    <!-- banner section -->
+     <section id="banner" class="banner">
+      <h2 class="aboutHead">ABOUT US</h2>
+      <p class="aboutPara">At Furniture World, we believe that furniture is more than just something that fills a space; it brings comfort, beauty, and personality to every home. We are passionate about offering high-quality furniture that combines modern designs, excellent craftsmanship, and everyday functionality. Our collection includes a wide range of stylish sofas, comfortable beds, elegant dining tables, wardrobes, and office furniture to suit every taste and lifestyle. 
+      </p>
+      <button class="aboutButton">LET'S TALK</button>
+     </section>
+
+    <!-- footer section -->
+     <section id="contact" class="contact">
+      <!-- contact us -->
+      <div class="contactDiv">
+         <h3 class="contactHead">Contact Us</h3>
+         <h4 class="contactPhn">+001-5455555</h4>
+         <p class="contactMail">info@gmail.com</p>
+         <div class="socialIcons">
+            <a href="https://www.facebook.com/" class="iconLink" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/?hl=en"  class="iconLink" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/?lang=en" class="iconLink" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+         </div>
+      </div>
+
+      <!-- subscribe -->
+      <div class="subscribe">
+         <h3 class="subHead">Join Us Mail</h3>
+         <div class="box">
+            <input class="subInput" type="email" placeholder="Email">
+            <button class="subButton">join</button>
+         </div>
+      </div>
+     </section>
+
+    <!-- foot -->
+     <p class="footer">&copy;2026 MyFurniture | All Rights Reserved | Designed by Reshma</p>
+</body>
+</html>
